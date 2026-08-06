@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Nike -wishlist</title>
+    <link rel="stylesheet" href="/CSS/likes.css">
+    <link rel="icon" type="image/png" href="/images/002-nike-logos-swoosh-white-removebg-preview.png">
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="header-logo">
+            <img src="/images/Nike-Logo.png">
+        </div>
+        <div class="header-functions">
+            <ul>
+                <li><a href="/index.html">home</a></li>
+                <li><a href="#">arrival</a></li>
+                <li><a href="#">store</a></li>
+                <li><a href="#">about</a></li>
+                <li><a href="#">contact</a></li>
+            </ul>
+        </div>
+        <div class="header-icons">
+            <input type="text" id="searchBox" placeholder="Search..." style="display:none;">
+            <a href="#" class="icon" id="searchIcon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+            <a href="#" class="icon">
+                <i class="fa-regular fa-heart"></i>
+                <span class="badge" id="saveCount">0</span>
+            </a>
+            <a href="#" class="icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="badge" id="cartCount">0</span>
+            </a>
+            <a href="/HTML/Login.html" class="icon">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <h1>Favorite Collection</h1>
+        <div id="cartList">
+            <div class="cart-item" data-price="1200">
+            <img src="/images/new-collection-2.jpg" alt="Air Jordan 1 2022">
+            <div>
+                <div class="item-name">Air Jordan 1 2022</div>
+                <div class="item-cat">Man's Shoes</div>
+                <div class="qty-control">
+                <button class="minus">-</button>
+                <span class="qty">1</span>
+                <button class="plus">+</button>
+                </div>
+            </div>
+            <div class="item-right">
+                <span class="item-price">1,200 LE</span>
+                <button class="add-cart-btn">Add Cart</button>
+            </div>
+            </div>
+
+            <div class="cart-item" data-price="1200">
+            <img src="/images/new-collection-5.jpg" alt="Air Jordan 1 2022">
+            <div>
+                <div class="item-name">Air Jordan 1 2022</div>
+                <div class="item-cat">Man's Shoes</div>
+                <div class="qty-control">
+                <button class="minus">-</button>
+                <span class="qty">1</span>
+                <button class="plus">+</button>
+                </div>
+            </div>
+            <div class="item-right">
+                <span class="item-price">1,200 LE</span>
+                <button class="add-cart-btn">Add Cart</button>
+            </div>
+            </div>
+            <div class="cart-item" data-price="1200">
+            <img src="/images/new-collection-3.jpg" alt="Air Jordan 1 2022">
+            <div>
+                <div class="item-name">Air Jordan 1 2022</div>
+                <div class="item-cat">Man's Shoes</div>
+                <div class="qty-control">
+                <button class="minus">-</button>
+                <span class="qty">1</span>
+                <button class="plus">+</button>
+                </div>
+            </div>
+            <div class="item-right">
+                <span class="item-price">1,200 LE</span>
+                <button class="add-cart-btn">Add Cart</button>
+            </div>
+            </div>
+        </div>
+        <div class="cart-total">Total: <span id="totalPrice">0</span> LE</div>
+    </main>
+    
+    <script src="/Js/likes.js"></script>
+</body>
+</html>

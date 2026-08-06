@@ -1,0 +1,1112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* the header section */
+
+.header-container{
+    display: flex;
+    width: 100%;
+    height: 60px ;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    /* box-shadow: 0 4px 12px rgba(0,0,0,.08); */
+}
+
+.header-logo img{
+    width: 72px;
+    height: 40px;
+}
+
+.header-functions{
+    position: relative;
+    z-index: 2;
+}
+
+.header-functions ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    position: absolute;
+    top: -15px;
+    left: -90px;
+}
+
+.header-functions a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: black;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 27px;
+    display: inline-block;
+}
+
+.header-functions a:hover{
+    color:#00A9CF;
+}
+
+.header-icons{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    position: relative;
+    z-index: 2;
+}
+
+.header-icons .icon{
+    position: relative;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #222;
+    font-size: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    transition: .3s ease;
+}
+
+.header-icons .icon:hover{
+    background: #00A9CF;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,169,207,.35);
+}
+
+.header-icons .badge{
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #00A9CF;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #fff;
+}
+
+#searchBox{
+    display: none;
+    width: 220px;
+    padding: 10px 15px;
+    border: 2px solid #e5e5e5;
+    border-radius: 30px;
+    outline: none;
+    font-size: 15px;
+    background-color: #fff;
+    color: #333;
+    transition: all 0.3s ease;
+    margin-right: 15px;
+}
+
+
+
+
+/* The home section */
+
+
+.home-section{
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.image-background img{
+    width: 1115px ;
+    height: 1115px;
+    position: absolute;
+    top:-170px;
+    left: 200px;
+    opacity: 0.03 ;
+}
+
+.image-moving{
+    position: absolute;
+    right: 200px;
+    top: -10px;
+    width: 650px;
+    height: 650px;
+    overflow: hidden;
+}
+
+.image-moving img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform: rotate(-25deg);
+    transition: transform 0.5s ease;
+}
+
+.upper-text p{
+    font-size: 100px;
+    text-transform: uppercase;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    left: 80px;
+    top:100px;
+}
+
+.under-text p{
+    font-size: 100px;
+    text-transform: uppercase;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    left: 80px;
+    top:190px;
+    color: #00A9CF;
+}
+
+.under-line-container{
+    position: relative;
+    width: 500px;
+    height: 500px;
+}
+
+.under-line {
+    width: 201px;
+    height: 4px;
+    background: black;
+    position: absolute;
+    left: 80px;
+    top: 300px;
+}
+
+.small-text-1 p{
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    top: 320px ;
+    left: 80px ;
+}
+
+.small-text-2 p{
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    top: 350px ;
+    left: 80px ;
+}
+
+.four-color-circles-button{
+    display: flex;
+    gap: 20px;
+    position: relative;
+}
+
+.four-color-circles-button button{
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    border: none;
+    position: absolute;
+}
+
+.blue-button{
+    background-color: #00A9CF;
+    top:-110px;
+    left: 80px;
+}
+
+.blue-button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px rgba(0, 169, 207, 0.4);
+}
+
+.red-button{
+    background-color:#AA2236 ;
+    top:-110px;
+    left: 185px;
+}
+
+.red-button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px #AA2236;
+}
+
+.orange-button{
+    background-color:#DC692B ;
+    top:-110px;
+    left: 290px;
+}
+
+.orange-button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px #DC692B;
+}
+
+.black-button{
+    background-color:#2A7A53 ;
+    top:-110px;
+    left: 395px;
+}
+
+.black-button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px #2A7A53;
+}
+
+.btn-home button{
+    background-color: #00A9CF;
+    color: #ecebeb;
+    border: none;
+    border-radius: 20px;
+    padding: 16px 50px;
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    text-transform: uppercase;
+    position: absolute;
+    left: 80px;
+    z-index: -1;
+}
+
+.btn-home button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px rgba(0, 169, 207, 0.4);
+}
+
+
+.big-button{
+    display: flex;
+    position: relative;
+}
+
+.big-button button{
+    background-color:#00A9CF;
+    width: 475px;
+    height: 475px;
+    border-radius: 50%;
+    border: none;
+    position: absolute;
+    top:-450px;
+    left: 830px;
+    z-index: -1;
+}
+
+.small-button{
+    display: flex;
+    position: relative;
+}
+
+.small-button button{
+    background-color:#AA2236;
+    width: 126px;
+    height: 126px;
+    border-radius: 50%;
+    border: none;
+    position: absolute;
+    top:-450px;
+    left: 1350px;
+}
+
+.toast-message .fa-heart{
+    color:#e63946;
+}
+
+
+
+
+/* The section new arrivals */
+
+
+.new-arrivel{
+    width:1440px ;
+    height: 425px;
+}
+
+.text-upper p{
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-size: 70px;
+    position: absolute;
+    left: 80px;
+}
+
+.text-lower p{
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-size: 70px;
+    position: absolute;
+    left: 80px;
+    top:870px;
+}
+
+.under-line-container-2{
+    position: relative;
+    width: 79px;
+    height: 4px;
+}
+
+.under-line-2 {
+    width: 201px;
+    height: 4px;
+    background: black;
+    position: absolute;
+    left: 80px;
+    top: 180px;
+}
+
+
+.small-text-section-1 p{
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size:20px;
+    position: absolute;
+    left: 80px;
+    top:990px;
+}
+
+
+.small-text-section-2 p{
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size:20px;
+    position: absolute;
+    left: 80px;
+    top:1020px;
+}
+
+.link-to-shop-all a{
+    text-decoration: none;
+    font-size: 30px;
+    color: #000000;
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-transform: capitalize;
+    position: absolute;
+    left: 80px;
+    top:1080px;
+    text-decoration: underline;
+}
+
+.link-to-shop-all a:hover{
+    color: #00A9CF;
+}
+
+
+.cards-sections{
+    justify-content: space-between;
+    margin:center;
+    gap: 20px;
+}
+
+
+.card-1{
+    width: 261px;
+    height: 400px;
+    position: absolute;
+    top:780px;
+    left:550px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.image-new-1 img{
+    width: 260px;
+    height: 320px;
+    border-radius: 5px;
+    position: absolute;
+    top:-50px;
+    border-radius: 20px  20px 0 0;
+    transition:.4s;
+}
+
+.name-baned-1 p{
+    font-size: 17px;
+    padding: 15px;
+    color: #000000;
+    position: absolute;
+    top:270px;
+}
+
+.gender-name-1 p{
+    font-size: 15px;
+    padding: 15px;
+    color: #a1a0a0;
+    position: absolute;
+    top: 290px;
+}
+
+.brand-price-1{
+    font-size: 20px;
+    padding: 15px;
+    color: #000000;
+    position: absolute;
+    top: 330px;
+    left: 150px;
+}
+
+.save-icon-1{
+    font-size: 20px;
+    position: absolute;
+    top:-30px;
+    left: 220px;
+}
+
+.btn-view-1 {
+    margin-top: 8px;
+}
+
+.btn-view-1 button {
+    background-color: #00A9CF;
+    color: #000;
+    font-size: 20px;
+    width: 110px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    position: absolute;
+    left: 20px;
+    top: 335px;
+}
+
+.card-2{
+    width: 261px;
+    height: 400px;
+    position: absolute;
+    top:780px;
+    left:850px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.image-new-2 img{
+    width: 260px;
+    height: 320px;
+    position: absolute;
+    top:-50px;
+    border-radius: 20px  20px 0 0;
+    transition:.4s;
+}
+
+.name-baned-2{
+    font-size: 17px;
+    padding: 15px;
+    color: #000000;
+    position: absolute;
+    top: 270px;
+}
+
+.gender-name-2{
+    font-size: 15px;
+    padding: 15px;
+    color: #a1a0a0;
+    position: absolute;
+    top: 290px;
+}
+
+
+.brand-price-2{
+    font-size: 20px;
+    padding: 15px;
+    color: #000000;
+    position: absolute;
+    top: 330px;
+    left: 150px;
+}
+
+.save-btn{
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 22px;
+    color: #ffffff;
+    transition: .3s;
+    position: absolute;
+    top:-20px;
+    left: 210px;
+}
+
+.save-btn:hover{
+    transform: scale(1.15);
+}
+
+.save-btn.saved i{
+    color: #e63946;
+}
+
+.btn-view-2 {
+    margin-top: 8px;
+}
+
+.btn-view-2 button {
+    background-color: #00A9CF;
+    color: #000;
+    font-size: 20px;
+    width: 110px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    position: absolute;
+    left: 20px;
+    top: 335px;
+}
+
+.card-3{
+    width: 261px;
+    height: 400px;
+    position: absolute;
+    top:780px;
+    left:1150px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+
+.image-new-3 img{
+    width: 260px;
+    height: 320px;
+    position: absolute;
+    top: -50px;
+    border-radius: 20px  20px 0 0;
+    transition:.4s;
+}
+
+.name-baned-3{
+    font-size: 17px;
+    padding: 15px;
+    color: #000000;
+    position: absolute;
+    top: 270px;
+}
+
+.gender-name-3{
+    font-size: 15px;
+    padding: 15px;
+    color: #a1a0a0;
+    position: absolute;
+    top: 290px;
+}
+
+
+.brand-price-3{
+    font-size: 20px;
+    padding: 15px;
+    color: #000000;
+    position: absolute;
+    top: 330px;
+    left: 150px;
+}
+
+.save-icon-3{
+    font-size: 20px;
+    position: absolute;
+    top:20px;
+    left: 220px;
+}
+
+
+.btn-view-3 {
+    margin-top: 8px;
+}
+
+.btn-view-3 button {
+    background-color: #00A9CF;
+    color: #000;
+    font-size: 20px;
+    width: 110px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    position: absolute;
+    left: 20px;
+    top: 335px;
+    transition:.3s;
+}
+
+.btn-view-3 button{
+    background:#008db0;
+    transform:translateY(-3px);
+}
+
+
+.card-1:hover{
+    transform:scale(1.05);
+}
+
+.card-2:hover {
+    transform:scale(1.05);
+}
+
+.card-3:hover{
+    transform:scale(1.05);
+}
+
+
+/* The collection section  */
+
+
+.collections-container{
+    width:100%;
+    padding:80px;
+}
+
+.collection-text p{
+    font-size:80px;
+    font-family:"Bebas Neue",sans-serif;
+    margin-bottom:10px;
+}
+
+.line{
+    width:200px;
+    height:4px;
+    background:#000;
+    margin-bottom:60px;
+}
+
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+}
+
+
+.product-card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s ease;
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.box-images{
+    width:100%;
+    height:360px;
+    overflow:hidden;
+}
+
+.box-images img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.product-card:hover img{
+    transform:scale(1.05);
+}
+
+.the-first-name{
+    padding:20px 20px 5px;
+}
+
+.the-first-name p{
+    font-size:30px;
+    font-family:"Bebas Neue",sans-serif;
+}
+
+.the-second-name{
+    padding:0 20px;
+}
+
+.the-second-name p{
+    color:#777;
+    font-size:18px;
+    font-family:"Be Vietnam Pro",sans-serif;
+}
+
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.the-price p{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.the-add-cart button{
+    background:#00A9CF;
+    color:#fff;
+    border:none;
+    padding:12px 28px;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.the-add-cart button:hover{
+    background:#008db0;
+    transform:translateY(-3px);
+}
+
+#toast {
+    position: fixed;
+    top: 30px;
+    right: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+    z-index: 9999;
+}
+
+.toast-message {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #ffffff;
+    color: #222;
+    padding: 16px 22px;
+    border-left: 6px solid #00A9CF;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.15);
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    transform: translateX(120%);
+    opacity: 0;
+    transition: transform .4s ease, opacity .4s ease;
+}
+
+.toast-message.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.toast-message i {
+    color: #00A9CF;
+    font-size: 24px;
+}
+
+#toast:empty{
+    display: none;
+}
+
+
+
+
+
+
+
+/* The Why US  Section */
+
+ /* The Why us Container */
+
+.why-us-conatiner{
+    width: 100%;
+    min-height: 820px;   /* or 900px if you need more space */
+    background-color: #2F2F2F;
+    position: relative;
+    margin-top: 150px;
+    overflow: hidden;
+}  
+
+
+.background-whyus img{
+    width: 1115px ;
+    height: 1115px;
+    position: absolute;
+    top:-170px;
+    left: 200px;
+    opacity: 0.1 ;
+}
+
+.up-text p {
+    font-size: 90px;
+    color:white;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    left: 80px;
+    top:130px;
+}
+
+.long-text p{
+    font-size: 70px;
+    color:white;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    position: absolute;
+    left: 80px;
+    top:230px;
+}
+
+.extra-longer {
+    max-width: 400px; 
+}
+
+.extra-longer p{
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;      
+    letter-spacing: 0.2px;
+    color: #e9e8e8;
+    margin: 0;
+    position: absolute;
+    top: 340px;
+    left: 80px;
+}
+
+.tips-about-us {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    position: absolute;
+    left: 80px;
+    top: 480px;
+}
+
+.tip-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 30px;
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 500;
+}
+
+.btn-whyus{
+    margin-top: 30px;
+}
+
+.btn-whyus button{
+    background: #14B6E7;
+    color: #fffefe;
+    border: none;
+    padding: 16px 40px;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: 800;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: absolute;
+    left: 80px;
+    top:680px
+}
+
+
+.circle-1{
+    width: 600px;
+    height: 600px;
+    background: #d9d9d9;
+    border-radius: 50%;
+    position: absolute;
+    left: 920px;
+    top:150px
+}
+
+.image-whyus img{
+    width: 780px ;
+    height: 700px;
+    position: absolute;
+    left: 760px;
+    top:150px;
+}
+
+
+
+
+
+/* The contact us section */
+/* Layout */
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    min-height: 700px;
+    margin: 0px auto;
+    padding: 80px 40px;
+}
+
+.contact-left,
+.contact-right {
+    flex: 1;
+}
+
+/* Heading */
+.contact-left h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 100px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+/* Form */
+.contact-left form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-left label {
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.contact-left input,
+.contact-left textarea {
+    background: #e4e4e4;
+    border: none;
+    border-radius: 4px;
+    padding: 14px;
+    margin-bottom: 20px;
+    font-family: inherit;
+}
+
+.contact-left textarea {
+    height: 100px;
+    resize: none;
+}
+
+.contact-left button {
+    width: fit-content;
+    background: #00A9CF;
+    color: #fff;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* Image */
+.contact-right img {
+    width: 100%;
+    display: block;
+}
+
+
+
+/* The footer section */
+
+footer {
+    width: 100%;
+    background: #000;
+}
+
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 40px;
+}
+
+.image-footer img{
+    height: 80px;
+}
+
+
+
+.footer-top .footer-links {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 40px 30px;
+}
+
+.footer-bottom .social-icons {
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    left: 200px;
+
+}
+
+.footer-bottom .social-icons i {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    color: #000;
+    border-radius: 50%;
+    font-size: 14px;
+}
+
+.footer-bottom .footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer a:hover {
+    opacity: 0.7;
+    color: #03beec;
+}
+
+/* Copyright strip */
+.footer-copy {
+    width: 100%;
+    background: #1a1a1a;
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+    padding: 12px 0;
+    margin: 0;
+}
